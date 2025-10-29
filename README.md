@@ -176,8 +176,8 @@ Please report issues or suggest improvements via the [Issues]() tab.
 
 ## Author
 - **Shuban Borkar**
-- GitHub: [shubanborkar](https://github.com/VNikhitha31)
-- Email: [shubanborkar@gmail.com](mailto:vistamsettynikhitha@gmail.com)
+- GitHub: [VNikhitha31](https://github.com/VNikhitha31)
+- Email: [vistamsettynikhitha@gmail.com](mailto:vistamsettynikhitha@gmail.com)
 
 ## License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
